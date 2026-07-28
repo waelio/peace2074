@@ -38,7 +38,7 @@
     "jwt-decode": "^3.1.2",
     "mitt": "^3.0.1",
     "pinia": "^2.1.4",
-    "quasar": "^2.12.3",
+    "quasar": "^2.22.0",
     "waelio-utils": "^5.0.1"
   },
   "overrides": {
